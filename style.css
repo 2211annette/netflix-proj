@@ -1,0 +1,124 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    background-image: url(https://assets.nflxext.com/ffe/siteui/vlv3/8d617e19-3c3c-4c28-8998-c9b14dbc7200/web/IN-en-20250901-TRIFECTA-perspective_48d84d4e-9558-46b8-a0f3-8b2dc8478431_medium.jpg);
+    background-size: cover;
+}
+#signin{
+    color: white;
+    background: red;
+    align-items: left;
+    position: absolute;
+    border-radius: 3px;
+    margin-left: 970px;
+    margin-top: 25px;
+    width: 90px;
+    height: 30px;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    
+}
+#lang{
+    margin-left: 850px;
+    margin-top: 25px;
+    position: absolute;
+    background-color: rgba(0,0,0,0.8);
+    color: white;
+    width: 100px;
+    height: 30px;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+#top-part{
+    background-color:rgba(0,0,0,0.7);
+    margin-bottom: 0px;
+}
+#logo{
+    padding: 0%;
+    margin-top: 5px;
+    margin-left: 130px;
+    width: 180px;
+    height: 80px;
+}
+#main{
+    background-color:rgba(0,0,0,0.7);
+   /* margin-top: 0px;*/
+    height: 600px;
+    position: absolute;
+    width: 1540px;
+}
+#main-heading{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white;
+    font-size: 55px;
+    text-align: center;
+    padding-top: 115px;
+    padding-bottom: 0px;
+}
+#subtitle{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-align: center;
+    font-size: 19.5px;
+    padding-top: 0px;
+}
+#q{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    padding-top: 5px;
+}
+#email{
+    margin-left: 500px;
+    width: 350px;
+    height: 50px;
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 4px;
+    font-size: 16px;
+    border-width: 1px;
+    border-color: gray;
+}
+#start{
+    width: 200px;
+    height: 53px;
+    background-color: red;
+    color: white;
+    font-size: 22px;
+    margin-left: 10px;
+    border-radius: 4px;
+}
+#movies{
+   background-color: rgba(0,0,0,0.7);
+   width: 1540px;
+    
+}
+#trendhead{
+    color: white;
+    margin-top: 600px;
+    font-size: 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 120px;
+    
+}
+.mimages{
+    height: 275px;
+    width:200px;
+    border-radius: 5px;
+}
+#kapil{
+    margin-left: 170px;
+}
+#saiyaara{
+    margin-left: 30px;
+}
+#wednesday{
+    margin-left: 30px;
+}
+#baxxxds{
+    margin-left: 30px;
+}
+#raid{
+    margin-left: 30px;
+}
